@@ -1,0 +1,6 @@
+* 8053311 - Eirik Nysveen, 7 seconds ago : Add visualization and repository link
+* 67f5be8 - Eirik Nysveen, 10 minutes ago : Apply Butterworth low-pass filter and compute RMSE
+* b7553ce - Eirik Nysveen, 16 minutes ago : Compute FFT amplitude spectrum and identify dominant frequencies
+* 762689a - Eirik Nysveen, 73 minutes ago : Solve mass-spring ODE symbolically with sympy
+* 0a3d6cc - Eirik Nysveen, 84 minutes ago : Initial setup: task notebook, data script, requirements
+* da4c724 - Enysv1n, 2 hours ago : Initial commit
